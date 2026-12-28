@@ -44,7 +44,9 @@ const html = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Minecraft Mod Creator · Fabric 26.4 模组工程生成器</title>
-<meta name="description" content="纯前端 Minecraft Java 26.4 + Fabric 模组工程生成器：可视化配置物品、方块、配方、自定义合成台、生物、仪式、容器、红石、作物、祭坛、Mixin、原版生物 / 配方 / 战利品箱改造与方块自然生成，一键导出含 Gradle Wrapper 的完整模组工程 ZIP。">
+<meta name="description" content="纯前端 Minecraft Java 26.4 + Fabric 模组工程生成器：可视化配置物品、方块、配方、自定义合成台、生物、仪式、容器、红石、作物、祭坛、Mixin、原版生物 / 配方 / 战利品箱改造与方块自然生成，一键导出含 Gradle Wrapper 的完整模组工程 ZIP。本项目代码、生成模板与文档由 AI 辅助生成。">
+<meta name="generator" content="Minecraft Mod Creator (AI-assisted, AI-generated code and docs)">
+<meta name="ai-generated" content="true">
 <meta name="theme-color" content="#241d16">
 <link rel="icon" href="${FAVICON}">
 <style>

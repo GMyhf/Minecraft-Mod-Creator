@@ -13,6 +13,8 @@
 
 > 本项目与 Mojang Studios / Microsoft 无关；Minecraft 是 Mojang Studios 的商标。
 
+> **AI 生成标注**：本项目（Minecraft Mod Creator 站点源码、生成模板与文档）由 AI 辅助生成与编写。AI 生成内容可能存在错误、遗漏或与最新游戏版本不一致之处，请在使用、构建与发布前自行核对和测试。页面 `<head>` 同步写入 `<meta name="generator" content="Minecraft Mod Creator (AI-assisted, AI-generated code and docs)">` 与 `<meta name="ai-generated" content="true">` 元信息并更新描述；界面本身不额外显示 AI 标识。
+
 ## 工具链版本
 
 | 组件 | 版本 |
@@ -244,7 +246,7 @@ gradlew.bat build
 node site-dev/build.mjs index.html
 ```
 
-脚本会把 `style.css`、`pixel-theme.css`（像素主题，内嵌原版方块贴图）、`gen.js`、`vanilla-data.js`、`vanilla-recipes.js`、`vanilla-extra.js`、`app.js` 以及 Gradle Wrapper 文件内联为单个 `index.html`，并把原版图标图集复制为带内容哈希的 `assets/vanilla-atlas.<hash>.webp`（当前 `index.html` 约 1689.6 KB，gzip 约 301 KB；图集约 0.43 MB 无损 WebP，并会自动清理旧哈希的图集文件）。页面首屏渲染完成后才异步加载图集：加载前图标位置先显示深色占位块，加载完成后通过 CSS 变量统一替换为雪碧图；即使图集加载失败，其余界面与导出功能仍可正常使用。打开页面需保留 `index.html` 同级的 `assets/` 目录，离线双击打开同样可用。
+脚本会把 `style.css`、`pixel-theme.css`（像素主题，内嵌原版方块贴图）、`gen.js`、`vanilla-data.js`、`vanilla-recipes.js`、`vanilla-extra.js`、`app.js` 以及 Gradle Wrapper 文件内联为单个 `index.html`，并把原版图标图集复制为带内容哈希的 `assets/vanilla-atlas.<hash>.webp`（当前 `index.html` 约 1689.9 KB，gzip 约 301.2 KB；图集约 0.43 MB 无损 WebP，并会自动清理旧哈希的图集文件）。页面首屏渲染完成后才异步加载图集：加载前图标位置先显示深色占位块，加载完成后通过 CSS 变量统一替换为雪碧图；即使图集加载失败，其余界面与导出功能仍可正常使用。打开页面需保留 `index.html` 同级的 `assets/` 目录，离线双击打开同样可用。
 
 如需更新原版配方物品列表（需要 Minecraft 26.4 服务端 jar）：
 
